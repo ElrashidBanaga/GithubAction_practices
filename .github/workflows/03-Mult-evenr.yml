@@ -10,4 +10,5 @@ jobs:
       runs-on: ubuntu-latest
 
       steps:
-         - run: echo "This run was triggered by $GITHUB_WORKSPACE"
+         - run: echo "This run was triggered by $GITHUB_EVENT_NAME"
+        #  - run: echo "This run was triggered by $GITHUB_WORKSPACE"
